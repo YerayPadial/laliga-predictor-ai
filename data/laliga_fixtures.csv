@@ -136,9 +136,9 @@ matchday,utc_date,date_str,status,home_team,away_team,real_result
 14,2026-11-28T20:00:00Z,28/11 21:00,FINISHED,Real Madrid,Alaves,1-2
 14,2026-11-29T13:00:00Z,29/11 14:00,FINISHED,Valencia,Osasuna,1-1
 14,2026-11-29T15:15:00Z,29/11 16:15,FINISHED,RC Deportivo La Coruña,Barcelona,1-5
-14,2026-11-29T17:30:00Z,29/11 18:30,IN_PLAY,Celta de Vigo,Villarreal,-
-14,2026-11-29T20:00:00Z,29/11 21:00,TIMED,Real Sociedad,Sevilla,-
-14,2026-11-30T20:00:00Z,30/11 21:00,TIMED,Espanyol,Getafe,-
+14,2026-11-29T17:30:00Z,29/11 18:30,FINISHED,Celta de Vigo,Villarreal,1-2
+14,2026-11-29T20:00:00Z,29/11 21:00,FINISHED,Real Sociedad,Sevilla,2-4
+14,2026-11-30T20:00:00Z,30/11 21:00,FINISHED,Espanyol,Getafe,0-0
 15,2026-12-04T20:00:00Z,04/12 21:00,TIMED,Alaves,Espanyol,-
 15,2026-12-05T13:00:00Z,05/12 14:00,TIMED,Real Racing Club de Santander,RC Deportivo La Coruña,-
 15,2026-12-05T15:15:00Z,05/12 16:15,TIMED,Rayo Vallecano,Levante,-
@@ -159,16 +159,16 @@ matchday,utc_date,date_str,status,home_team,away_team,real_result
 16,2026-12-13T17:30:00Z,13/12 18:30,TIMED,Real Sociedad,Getafe,-
 16,2026-12-13T20:00:00Z,13/12 21:00,TIMED,Real Madrid,Osasuna,-
 16,2026-12-14T20:00:00Z,14/12 21:00,TIMED,Espanyol,Celta de Vigo,-
-17,2026-12-20T00:00:00Z,20/12 01:00,SCHEDULED,Athletic Bilbao,Real Betis,-
+17,2026-12-19T13:00:00Z,19/12 14:00,TIMED,Sevilla,Real Racing Club de Santander,-
+17,2026-12-19T15:15:00Z,19/12 16:15,TIMED,Valencia,Espanyol,-
+17,2026-12-19T17:30:00Z,19/12 18:30,TIMED,Osasuna,Villarreal,-
+17,2026-12-19T20:00:00Z,19/12 21:00,TIMED,Barcelona,Real Sociedad,-
 17,2026-12-20T00:00:00Z,20/12 01:00,SCHEDULED,Getafe,Levante,-
-17,2026-12-20T00:00:00Z,20/12 01:00,SCHEDULED,Alaves,Elche,-
-17,2026-12-20T00:00:00Z,20/12 01:00,SCHEDULED,Valencia,Espanyol,-
-17,2026-12-20T00:00:00Z,20/12 01:00,SCHEDULED,Osasuna,Villarreal,-
-17,2026-12-20T00:00:00Z,20/12 01:00,SCHEDULED,Barcelona,Real Sociedad,-
-17,2026-12-20T00:00:00Z,20/12 01:00,SCHEDULED,Celta de Vigo,Atletico Madrid,-
-17,2026-12-20T00:00:00Z,20/12 01:00,SCHEDULED,Rayo Vallecano,Málaga CF,-
-17,2026-12-20T00:00:00Z,20/12 01:00,SCHEDULED,RC Deportivo La Coruña,Real Madrid,-
-17,2026-12-20T00:00:00Z,20/12 01:00,SCHEDULED,Sevilla,Real Racing Club de Santander,-
+17,2026-12-20T13:00:00Z,20/12 14:00,TIMED,Rayo Vallecano,Málaga CF,-
+17,2026-12-20T15:15:00Z,20/12 16:15,TIMED,Celta de Vigo,Atletico Madrid,-
+17,2026-12-20T17:30:00Z,20/12 18:30,TIMED,Alaves,Elche,-
+17,2026-12-20T20:00:00Z,20/12 21:00,TIMED,RC Deportivo La Coruña,Real Madrid,-
+17,2026-12-21T20:00:00Z,21/12 21:00,TIMED,Athletic Bilbao,Real Betis,-
 18,2027-01-03T00:00:00Z,03/01 01:00,SCHEDULED,Real Madrid,Getafe,-
 18,2027-01-03T00:00:00Z,03/01 01:00,SCHEDULED,Real Sociedad,Osasuna,-
 18,2027-01-03T00:00:00Z,03/01 01:00,SCHEDULED,Levante,Valencia,-

@@ -219,8 +219,8 @@ matchday,utc_date,date_str,status,home_team,away_team,real_result
 22,2027-01-31T00:00:00Z,31/01 01:00,SCHEDULED,Sevilla,Athletic Bilbao,-
 22,2027-01-31T00:00:00Z,31/01 01:00,SCHEDULED,Osasuna,RC Deportivo La Coruña,-
 22,2027-01-31T00:00:00Z,31/01 01:00,SCHEDULED,Málaga CF,Alaves,-
-23,2026-12-02T18:00:00Z,02/12 19:00,TIMED,Real Sociedad,Real Madrid,-
-23,2026-12-02T20:30:00Z,02/12 21:30,TIMED,Barcelona,Atletico Madrid,-
+23,2026-12-02T18:00:00Z,02/12 19:00,FINISHED,Real Sociedad,Real Madrid,0-4
+23,2026-12-02T20:30:00Z,02/12 21:30,FINISHED,Barcelona,Atletico Madrid,2-1
 23,2027-02-07T00:00:00Z,07/02 01:00,SCHEDULED,Athletic Bilbao,Osasuna,-
 23,2027-02-07T00:00:00Z,07/02 01:00,SCHEDULED,Alaves,Celta de Vigo,-
 23,2027-02-07T00:00:00Z,07/02 01:00,SCHEDULED,Real Betis,Sevilla,-

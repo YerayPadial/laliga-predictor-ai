@@ -163,9 +163,9 @@ matchday,utc_date,date_str,status,home_team,away_team,real_result
 17,2026-12-19T15:15:00Z,19/12 16:15,TIMED,Valencia,Espanyol,-
 17,2026-12-19T17:30:00Z,19/12 18:30,TIMED,Osasuna,Villarreal,-
 17,2026-12-19T20:00:00Z,19/12 21:00,TIMED,Barcelona,Real Sociedad,-
-17,2026-12-20T00:00:00Z,20/12 01:00,SCHEDULED,Getafe,Levante,-
 17,2026-12-20T13:00:00Z,20/12 14:00,TIMED,Rayo Vallecano,Málaga CF,-
 17,2026-12-20T15:15:00Z,20/12 16:15,TIMED,Celta de Vigo,Atletico Madrid,-
+17,2026-12-20T17:30:00Z,20/12 18:30,TIMED,Getafe,Levante,-
 17,2026-12-20T17:30:00Z,20/12 18:30,TIMED,Alaves,Elche,-
 17,2026-12-20T20:00:00Z,20/12 21:00,TIMED,RC Deportivo La Coruña,Real Madrid,-
 17,2026-12-21T20:00:00Z,21/12 21:00,TIMED,Athletic Bilbao,Real Betis,-

@@ -140,13 +140,13 @@ matchday,utc_date,date_str,status,home_team,away_team,real_result
 14,2026-11-29T20:00:00Z,29/11 21:00,FINISHED,Real Sociedad,Sevilla,2-4
 14,2026-11-30T20:00:00Z,30/11 21:00,FINISHED,Espanyol,Getafe,0-0
 15,2026-12-04T20:00:00Z,04/12 21:00,FINISHED,Alaves,Espanyol,2-2
-15,2026-12-05T13:00:00Z,05/12 14:00,TIMED,Real Racing Club de Santander,RC Deportivo La Coruña,-
-15,2026-12-05T15:15:00Z,05/12 16:15,TIMED,Rayo Vallecano,Levante,-
-15,2026-12-05T17:30:00Z,05/12 18:30,TIMED,Villarreal,Real Sociedad,-
-15,2026-12-05T20:00:00Z,05/12 21:00,TIMED,Barcelona,Celta de Vigo,-
-15,2026-12-06T13:00:00Z,06/12 14:00,TIMED,Osasuna,Elche,-
-15,2026-12-06T15:15:00Z,06/12 16:15,TIMED,Athletic Bilbao,Real Madrid,-
-15,2026-12-06T17:30:00Z,06/12 18:30,TIMED,Getafe,Valencia,-
+15,2026-12-05T13:00:00Z,05/12 14:00,FINISHED,Real Racing Club de Santander,RC Deportivo La Coruña,1-2
+15,2026-12-05T15:15:00Z,05/12 16:15,FINISHED,Rayo Vallecano,Levante,2-1
+15,2026-12-05T17:30:00Z,05/12 18:30,FINISHED,Villarreal,Real Sociedad,3-1
+15,2026-12-05T20:00:00Z,05/12 21:00,FINISHED,Barcelona,Celta de Vigo,4-1
+15,2026-12-06T13:00:00Z,06/12 14:00,FINISHED,Osasuna,Elche,2-0
+15,2026-12-06T15:15:00Z,06/12 16:15,FINISHED,Athletic Bilbao,Real Madrid,1-1
+15,2026-12-06T17:30:00Z,06/12 18:30,IN_PLAY,Getafe,Valencia,-
 15,2026-12-06T20:00:00Z,06/12 21:00,TIMED,Atletico Madrid,Real Betis,-
 15,2026-12-07T20:00:00Z,07/12 21:00,TIMED,Sevilla,Málaga CF,-
 16,2026-12-11T20:00:00Z,11/12 21:00,TIMED,Elche,Sevilla,-
@@ -169,16 +169,16 @@ matchday,utc_date,date_str,status,home_team,away_team,real_result
 17,2026-12-20T17:30:00Z,20/12 18:30,TIMED,Alaves,Elche,-
 17,2026-12-20T20:00:00Z,20/12 21:00,TIMED,RC Deportivo La Coruña,Real Madrid,-
 17,2026-12-21T20:00:00Z,21/12 21:00,TIMED,Athletic Bilbao,Real Betis,-
-18,2027-01-03T00:00:00Z,03/01 01:00,SCHEDULED,Real Madrid,Getafe,-
-18,2027-01-03T00:00:00Z,03/01 01:00,SCHEDULED,Real Sociedad,Osasuna,-
-18,2027-01-03T00:00:00Z,03/01 01:00,SCHEDULED,Levante,Valencia,-
-18,2027-01-03T00:00:00Z,03/01 01:00,SCHEDULED,Real Racing Club de Santander,Athletic Bilbao,-
-18,2027-01-03T00:00:00Z,03/01 01:00,SCHEDULED,Málaga CF,Elche,-
-18,2027-01-03T00:00:00Z,03/01 01:00,SCHEDULED,Real Betis,Alaves,-
-18,2027-01-03T00:00:00Z,03/01 01:00,SCHEDULED,Celta de Vigo,RC Deportivo La Coruña,-
-18,2027-01-03T00:00:00Z,03/01 01:00,SCHEDULED,Espanyol,Barcelona,-
-18,2027-01-03T00:00:00Z,03/01 01:00,SCHEDULED,Villarreal,Sevilla,-
-18,2027-01-03T00:00:00Z,03/01 01:00,SCHEDULED,Rayo Vallecano,Atletico Madrid,-
+18,2027-01-02T13:00:00Z,02/01 14:00,TIMED,Rayo Vallecano,Atletico Madrid,-
+18,2027-01-02T15:15:00Z,02/01 16:15,TIMED,Levante,Valencia,-
+18,2027-01-02T17:30:00Z,02/01 18:30,TIMED,Real Sociedad,Osasuna,-
+18,2027-01-02T20:00:00Z,02/01 21:00,TIMED,Espanyol,Barcelona,-
+18,2027-01-03T13:00:00Z,03/01 14:00,TIMED,Villarreal,Sevilla,-
+18,2027-01-03T15:15:00Z,03/01 16:15,TIMED,Real Madrid,Getafe,-
+18,2027-01-03T17:30:00Z,03/01 18:30,TIMED,Real Racing Club de Santander,Athletic Bilbao,-
+18,2027-01-03T17:30:00Z,03/01 18:30,TIMED,Málaga CF,Elche,-
+18,2027-01-03T20:00:00Z,03/01 21:00,TIMED,Celta de Vigo,RC Deportivo La Coruña,-
+18,2027-01-04T20:00:00Z,04/01 21:00,TIMED,Real Betis,Alaves,-
 19,2027-01-10T00:00:00Z,10/01 01:00,SCHEDULED,Athletic Bilbao,Villarreal,-
 19,2027-01-10T00:00:00Z,10/01 01:00,SCHEDULED,Elche,Getafe,-
 19,2027-01-10T00:00:00Z,10/01 01:00,SCHEDULED,Real Madrid,Levante,-

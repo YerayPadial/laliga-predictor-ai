@@ -154,10 +154,10 @@ matchday,utc_date,date_str,status,home_team,away_team,real_result
 16,2026-12-12T15:15:00Z,12/12 16:15,FINISHED,Villarreal,Rayo Vallecano,2-0
 16,2026-12-12T17:30:00Z,12/12 18:30,FINISHED,Málaga CF,Barcelona,0-6
 16,2026-12-12T20:00:00Z,12/12 21:00,FINISHED,Real Betis,Real Racing Club de Santander,1-1
-16,2026-12-13T13:00:00Z,13/12 14:00,TIMED,Atletico Madrid,Valencia,-
-16,2026-12-13T15:15:00Z,13/12 16:15,TIMED,RC Deportivo La Coruña,Athletic Bilbao,-
-16,2026-12-13T17:30:00Z,13/12 18:30,TIMED,Real Sociedad,Getafe,-
-16,2026-12-13T20:00:00Z,13/12 21:00,TIMED,Real Madrid,Osasuna,-
+16,2026-12-13T13:00:00Z,13/12 14:00,FINISHED,Atletico Madrid,Valencia,2-2
+16,2026-12-13T15:15:00Z,13/12 16:15,FINISHED,RC Deportivo La Coruña,Athletic Bilbao,1-1
+16,2026-12-13T17:30:00Z,13/12 18:30,FINISHED,Real Sociedad,Getafe,2-0
+16,2026-12-13T20:00:00Z,13/12 21:00,FINISHED,Real Madrid,Osasuna,5-0
 16,2026-12-14T20:00:00Z,14/12 21:00,TIMED,Espanyol,Celta de Vigo,-
 17,2026-12-19T13:00:00Z,19/12 14:00,TIMED,Sevilla,Real Racing Club de Santander,-
 17,2026-12-19T15:15:00Z,19/12 16:15,TIMED,Valencia,Espanyol,-

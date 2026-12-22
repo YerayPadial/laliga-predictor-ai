@@ -168,7 +168,7 @@ matchday,utc_date,date_str,status,home_team,away_team,real_result
 17,2026-12-20T17:30:00Z,20/12 18:30,FINISHED,Getafe,Levante,1-0
 17,2026-12-20T17:30:00Z,20/12 18:30,FINISHED,Alaves,Elche,2-0
 17,2026-12-20T20:00:00Z,20/12 21:00,FINISHED,RC Deportivo La Coruña,Real Madrid,0-3
-17,2026-12-21T20:00:00Z,21/12 21:00,TIMED,Athletic Bilbao,Real Betis,-
+17,2026-12-21T20:00:00Z,21/12 21:00,FINISHED,Athletic Bilbao,Real Betis,2-1
 18,2027-01-02T13:00:00Z,02/01 14:00,TIMED,Rayo Vallecano,Atletico Madrid,-
 18,2027-01-02T15:15:00Z,02/01 16:15,TIMED,Levante,Valencia,-
 18,2027-01-02T17:30:00Z,02/01 18:30,TIMED,Real Sociedad,Osasuna,-
@@ -182,10 +182,10 @@ matchday,utc_date,date_str,status,home_team,away_team,real_result
 19,2027-01-08T20:00:00Z,08/01 21:00,TIMED,Elche,Getafe,-
 19,2027-01-09T13:00:00Z,09/01 14:00,TIMED,Atletico Madrid,Real Racing Club de Santander,-
 19,2027-01-09T15:15:00Z,09/01 16:15,TIMED,RC Deportivo La Coruña,Rayo Vallecano,-
-19,2027-01-09T17:30:00Z,09/01 18:30,TIMED,Valencia,Málaga CF,-
 19,2027-01-09T20:00:00Z,09/01 21:00,TIMED,Real Madrid,Levante,-
 19,2027-01-10T13:00:00Z,10/01 14:00,TIMED,Alaves,Real Sociedad,-
 19,2027-01-10T15:15:00Z,10/01 16:15,TIMED,Espanyol,Real Betis,-
+19,2027-01-10T15:15:00Z,10/01 16:15,TIMED,Valencia,Málaga CF,-
 19,2027-01-10T17:30:00Z,10/01 18:30,TIMED,Athletic Bilbao,Villarreal,-
 19,2027-01-10T20:00:00Z,10/01 21:00,TIMED,Osasuna,Barcelona,-
 19,2027-01-11T20:00:00Z,11/01 21:00,TIMED,Sevilla,Celta de Vigo,-

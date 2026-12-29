@@ -189,16 +189,16 @@ matchday,utc_date,date_str,status,home_team,away_team,real_result
 19,2027-01-10T17:30:00Z,10/01 18:30,TIMED,Athletic Bilbao,Villarreal,-
 19,2027-01-10T20:00:00Z,10/01 21:00,TIMED,Osasuna,Barcelona,-
 19,2027-01-11T20:00:00Z,11/01 21:00,TIMED,Sevilla,Celta de Vigo,-
-20,2027-01-17T00:00:00Z,17/01 01:00,SCHEDULED,Málaga CF,Real Madrid,-
-20,2027-01-17T00:00:00Z,17/01 01:00,SCHEDULED,Barcelona,Elche,-
-20,2027-01-17T00:00:00Z,17/01 01:00,SCHEDULED,Villarreal,Alaves,-
-20,2027-01-17T00:00:00Z,17/01 01:00,SCHEDULED,Real Racing Club de Santander,Osasuna,-
-20,2027-01-17T00:00:00Z,17/01 01:00,SCHEDULED,Levante,Espanyol,-
-20,2027-01-17T00:00:00Z,17/01 01:00,SCHEDULED,Celta de Vigo,Valencia,-
-20,2027-01-17T00:00:00Z,17/01 01:00,SCHEDULED,Getafe,Athletic Bilbao,-
-20,2027-01-17T00:00:00Z,17/01 01:00,SCHEDULED,Rayo Vallecano,Sevilla,-
-20,2027-01-17T00:00:00Z,17/01 01:00,SCHEDULED,Real Betis,RC Deportivo La Coruña,-
-20,2027-01-17T00:00:00Z,17/01 01:00,SCHEDULED,Atletico Madrid,Real Sociedad,-
+20,2027-01-15T20:00:00Z,15/01 21:00,TIMED,Levante,Espanyol,-
+20,2027-01-16T13:00:00Z,16/01 14:00,TIMED,Villarreal,Alaves,-
+20,2027-01-16T15:15:00Z,16/01 16:15,TIMED,Atletico Madrid,Real Sociedad,-
+20,2027-01-16T17:30:00Z,16/01 18:30,TIMED,Real Betis,RC Deportivo La Coruña,-
+20,2027-01-16T20:00:00Z,16/01 21:00,TIMED,Málaga CF,Real Madrid,-
+20,2027-01-17T13:00:00Z,17/01 14:00,TIMED,Getafe,Athletic Bilbao,-
+20,2027-01-17T15:15:00Z,17/01 16:15,TIMED,Barcelona,Elche,-
+20,2027-01-17T17:30:00Z,17/01 18:30,TIMED,Rayo Vallecano,Sevilla,-
+20,2027-01-17T20:00:00Z,17/01 21:00,TIMED,Celta de Vigo,Valencia,-
+20,2027-01-18T20:00:00Z,18/01 21:00,TIMED,Real Racing Club de Santander,Osasuna,-
 21,2027-01-24T00:00:00Z,24/01 01:00,SCHEDULED,Real Madrid,Real Betis,-
 21,2027-01-24T00:00:00Z,24/01 01:00,SCHEDULED,Getafe,Osasuna,-
 21,2027-01-24T00:00:00Z,24/01 01:00,SCHEDULED,Valencia,Sevilla,-

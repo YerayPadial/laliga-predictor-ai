@@ -169,8 +169,8 @@ matchday,utc_date,date_str,status,home_team,away_team,real_result
 17,2026-12-20T17:30:00Z,20/12 18:30,FINISHED,Alaves,Elche,2-0
 17,2026-12-20T20:00:00Z,20/12 21:00,FINISHED,RC Deportivo La Coruña,Real Madrid,0-3
 17,2026-12-21T20:00:00Z,21/12 21:00,FINISHED,Athletic Bilbao,Real Betis,2-1
-18,2027-01-02T13:00:00Z,02/01 14:00,TIMED,Rayo Vallecano,Atletico Madrid,-
-18,2027-01-02T15:15:00Z,02/01 16:15,TIMED,Levante,Valencia,-
+18,2027-01-02T13:00:00Z,02/01 14:00,FINISHED,Rayo Vallecano,Atletico Madrid,1-2
+18,2027-01-02T15:15:00Z,02/01 16:15,IN_PLAY,Levante,Valencia,-
 18,2027-01-02T17:30:00Z,02/01 18:30,TIMED,Real Sociedad,Osasuna,-
 18,2027-01-02T20:00:00Z,02/01 21:00,TIMED,Espanyol,Barcelona,-
 18,2027-01-03T13:00:00Z,03/01 14:00,TIMED,Villarreal,Sevilla,-
